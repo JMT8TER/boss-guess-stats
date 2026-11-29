@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T14:06:10-05:00",
- "total_correct": 151,
- "total_guesses": 1117,
+ "updated": "2026-11-29T14:09:05-05:00",
+ "total_correct": 154,
+ "total_guesses": 1123,
  "percent": 14,
  "player_count": 103,
  "players": [
@@ -9,7 +9,7 @@
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 15,
-   "guesses": 117,
+   "guesses": 118,
    "percent": 13
   },
   {
@@ -22,9 +22,16 @@
   {
    "name": "Nicky",
    "platform": "tiktok",
-   "correct": 13,
-   "guesses": 92,
-   "percent": 14
+   "correct": 14,
+   "guesses": 93,
+   "percent": 15
+  },
+  {
+   "name": "Hutch \ud83c\uddfa\ud83c\uddf8 \ufe3b\u30c7\u2550\u4e00",
+   "platform": "tiktok",
+   "correct": 8,
+   "guesses": 40,
+   "percent": 20
   },
   {
    "name": "xBourbonMeUpx",
@@ -34,13 +41,6 @@
    "percent": 19
   },
   {
-   "name": "Hutch \ud83c\uddfa\ud83c\uddf8 \ufe3b\u30c7\u2550\u4e00",
-   "platform": "tiktok",
-   "correct": 7,
-   "guesses": 39,
-   "percent": 18
-  },
-  {
    "name": "austinsquatch",
    "platform": "twitch",
    "correct": 7,
@@ -48,10 +48,17 @@
    "percent": 14
   },
   {
+   "name": "charlesgrates",
+   "platform": "tiktok",
+   "correct": 6,
+   "guesses": 39,
+   "percent": 15
+  },
+  {
    "name": "Mark castillo",
    "platform": "tiktok",
    "correct": 6,
-   "guesses": 40,
+   "guesses": 41,
    "percent": 15
   },
   {
@@ -67,13 +74,6 @@
    "correct": 5,
    "guesses": 25,
    "percent": 20
-  },
-  {
-   "name": "charlesgrates",
-   "platform": "tiktok",
-   "correct": 5,
-   "guesses": 38,
-   "percent": 13
   },
   {
    "name": "StephiezCreations",
@@ -170,8 +170,8 @@
    "name": "yeeters4life",
    "platform": "tiktok",
    "correct": 2,
-   "guesses": 15,
-   "percent": 13
+   "guesses": 16,
+   "percent": 12
   },
   {
    "name": "\u2605It's Mel\u2605",
