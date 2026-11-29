@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T12:47:31-05:00",
- "total_correct": 143,
- "total_guesses": 1087,
+ "updated": "2026-11-29T12:51:13-05:00",
+ "total_correct": 144,
+ "total_guesses": 1090,
  "percent": 13,
  "player_count": 102,
  "players": [
@@ -13,18 +13,18 @@
    "percent": 12
   },
   {
+   "name": "shedmanstu",
+   "platform": "tiktok",
+   "correct": 14,
+   "guesses": 112,
+   "percent": 12
+  },
+  {
    "name": "Nicky",
    "platform": "tiktok",
    "correct": 13,
    "guesses": 88,
    "percent": 15
-  },
-  {
-   "name": "shedmanstu",
-   "platform": "tiktok",
-   "correct": 13,
-   "guesses": 111,
-   "percent": 12
   },
   {
    "name": "xBourbonMeUpx",
@@ -408,7 +408,7 @@
    "name": "Cautiously_Optimistic09",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 3,
+   "guesses": 4,
    "percent": 0
   },
   {
@@ -464,7 +464,7 @@
    "name": "Garrett",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 1,
+   "guesses": 2,
    "percent": 0
   },
   {
