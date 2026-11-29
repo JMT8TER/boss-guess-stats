@@ -1,22 +1,22 @@
 {
- "updated": "2026-11-29T12:51:13-05:00",
- "total_correct": 144,
- "total_guesses": 1090,
+ "updated": "2026-11-29T12:59:06-05:00",
+ "total_correct": 146,
+ "total_guesses": 1093,
  "percent": 13,
  "player_count": 102,
  "players": [
+  {
+   "name": "shedmanstu",
+   "platform": "tiktok",
+   "correct": 15,
+   "guesses": 113,
+   "percent": 13
+  },
   {
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 15,
    "guesses": 129,
-   "percent": 12
-  },
-  {
-   "name": "shedmanstu",
-   "platform": "tiktok",
-   "correct": 14,
-   "guesses": 112,
    "percent": 12
   },
   {
@@ -244,6 +244,13 @@
    "percent": 20
   },
   {
+   "name": "Cautiously_Optimistic09",
+   "platform": "tiktok",
+   "correct": 1,
+   "guesses": 5,
+   "percent": 20
+  },
+  {
    "name": "Chronos Ice Breaks",
    "platform": "tiktok",
    "correct": 1,
@@ -405,13 +412,6 @@
    "percent": 0
   },
   {
-   "name": "Cautiously_Optimistic09",
-   "platform": "tiktok",
-   "correct": 0,
-   "guesses": 4,
-   "percent": 0
-  },
-  {
    "name": "chronicallyanxious93",
    "platform": "tiktok",
    "correct": 0,
@@ -464,7 +464,7 @@
    "name": "Garrett",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 2,
+   "guesses": 3,
    "percent": 0
   },
   {
