@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T11:59:37-05:00",
+ "updated": "2026-11-29T12:47:31-05:00",
  "total_correct": 143,
- "total_guesses": 1084,
+ "total_guesses": 1087,
  "percent": 13,
- "player_count": 101,
+ "player_count": 102,
  "players": [
   {
    "name": "JMJ",
@@ -23,7 +23,7 @@
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 13,
-   "guesses": 110,
+   "guesses": 111,
    "percent": 12
   },
   {
@@ -408,7 +408,7 @@
    "name": "Cautiously_Optimistic09",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 2,
+   "guesses": 3,
    "percent": 0
   },
   {
@@ -458,6 +458,13 @@
    "platform": "tiktok",
    "correct": 0,
    "guesses": 3,
+   "percent": 0
+  },
+  {
+   "name": "Garrett",
+   "platform": "tiktok",
+   "correct": 0,
+   "guesses": 1,
    "percent": 0
   },
   {
