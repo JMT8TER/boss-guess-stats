@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-29T13:10:19-05:00",
+ "updated": "2026-11-29T13:27:32-05:00",
  "total_correct": 147,
- "total_guesses": 1096,
+ "total_guesses": 1102,
  "percent": 13,
- "player_count": 102,
+ "player_count": 103,
  "players": [
   {
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 15,
-   "guesses": 113,
+   "guesses": 114,
    "percent": 13
   },
   {
@@ -23,7 +23,7 @@
    "name": "Nicky",
    "platform": "tiktok",
    "correct": 13,
-   "guesses": 88,
+   "guesses": 89,
    "percent": 15
   },
   {
@@ -65,7 +65,7 @@
    "name": "Mark castillo",
    "platform": "tiktok",
    "correct": 5,
-   "guesses": 38,
+   "guesses": 39,
    "percent": 13
   },
   {
@@ -135,7 +135,7 @@
    "name": "charlesgrates",
    "platform": "tiktok",
    "correct": 3,
-   "guesses": 34,
+   "guesses": 35,
    "percent": 9
   },
   {
@@ -258,13 +258,6 @@
    "percent": 20
   },
   {
-   "name": "Cautiously_Optimistic09",
-   "platform": "tiktok",
-   "correct": 1,
-   "guesses": 6,
-   "percent": 17
-  },
-  {
    "name": "charlesbutts717",
    "platform": "tiktok",
    "correct": 1,
@@ -284,6 +277,13 @@
    "correct": 1,
    "guesses": 6,
    "percent": 17
+  },
+  {
+   "name": "Cautiously_Optimistic09",
+   "platform": "tiktok",
+   "correct": 1,
+   "guesses": 7,
+   "percent": 14
   },
   {
    "name": "rickybilby",
@@ -458,6 +458,13 @@
    "platform": "tiktok",
    "correct": 0,
    "guesses": 3,
+   "percent": 0
+  },
+  {
+   "name": "Fupa Chalupa",
+   "platform": "tiktok",
+   "correct": 0,
+   "guesses": 1,
    "percent": 0
   },
   {
