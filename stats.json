@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T12:59:06-05:00",
- "total_correct": 146,
- "total_guesses": 1093,
+ "updated": "2026-11-29T13:10:19-05:00",
+ "total_correct": 147,
+ "total_guesses": 1096,
  "percent": 13,
  "player_count": 102,
  "players": [
@@ -44,7 +44,7 @@
    "name": "Hutch \ud83c\uddfa\ud83c\uddf8 \ufe3b\u30c7\u2550\u4e00",
    "platform": "tiktok",
    "correct": 6,
-   "guesses": 37,
+   "guesses": 38,
    "percent": 16
   },
   {
@@ -132,6 +132,13 @@
    "percent": 11
   },
   {
+   "name": "charlesgrates",
+   "platform": "tiktok",
+   "correct": 3,
+   "guesses": 34,
+   "percent": 9
+  },
+  {
    "name": "Mike Haggitt",
    "platform": "tiktok",
    "correct": 2,
@@ -172,13 +179,6 @@
    "correct": 2,
    "guesses": 27,
    "percent": 7
-  },
-  {
-   "name": "charlesgrates",
-   "platform": "tiktok",
-   "correct": 2,
-   "guesses": 33,
-   "percent": 6
   },
   {
    "name": "L@cutus420",
@@ -244,13 +244,6 @@
    "percent": 20
   },
   {
-   "name": "Cautiously_Optimistic09",
-   "platform": "tiktok",
-   "correct": 1,
-   "guesses": 5,
-   "percent": 20
-  },
-  {
    "name": "Chronos Ice Breaks",
    "platform": "tiktok",
    "correct": 1,
@@ -263,6 +256,13 @@
    "correct": 1,
    "guesses": 5,
    "percent": 20
+  },
+  {
+   "name": "Cautiously_Optimistic09",
+   "platform": "tiktok",
+   "correct": 1,
+   "guesses": 6,
+   "percent": 17
   },
   {
    "name": "charlesbutts717",
