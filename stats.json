@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T13:27:32-05:00",
- "total_correct": 147,
- "total_guesses": 1102,
+ "updated": "2026-11-29T13:36:44-05:00",
+ "total_correct": 148,
+ "total_guesses": 1106,
  "percent": 13,
  "player_count": 103,
  "players": [
@@ -9,7 +9,7 @@
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 15,
-   "guesses": 114,
+   "guesses": 115,
    "percent": 13
   },
   {
@@ -23,8 +23,8 @@
    "name": "Nicky",
    "platform": "tiktok",
    "correct": 13,
-   "guesses": 89,
-   "percent": 15
+   "guesses": 90,
+   "percent": 14
   },
   {
    "name": "xBourbonMeUpx",
@@ -100,8 +100,8 @@
    "name": "JimiSleevz",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 27,
-   "percent": 15
+   "guesses": 28,
+   "percent": 14
   },
   {
    "name": "stormshadow\ud83d\udc3b\u200d\u2744\ufe0f\ud83d\udc51",
@@ -109,6 +109,13 @@
    "correct": 4,
    "guesses": 28,
    "percent": 14
+  },
+  {
+   "name": "charlesgrates",
+   "platform": "tiktok",
+   "correct": 4,
+   "guesses": 36,
+   "percent": 11
   },
   {
    "name": "9LivesGam1ng",
@@ -130,13 +137,6 @@
    "correct": 3,
    "guesses": 27,
    "percent": 11
-  },
-  {
-   "name": "charlesgrates",
-   "platform": "tiktok",
-   "correct": 3,
-   "guesses": 35,
-   "percent": 9
   },
   {
    "name": "Mike Haggitt",
