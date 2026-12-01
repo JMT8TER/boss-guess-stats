@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T17:10:54-05:00",
+ "updated": "2026-12-01T17:42:45-05:00",
  "total_correct": 154,
- "total_guesses": 1123,
+ "total_guesses": 1130,
  "percent": 14,
  "player_count": 103,
  "players": [
@@ -9,21 +9,21 @@
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 15,
-   "guesses": 118,
+   "guesses": 119,
    "percent": 13
   },
   {
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 15,
-   "guesses": 129,
+   "guesses": 130,
    "percent": 12
   },
   {
    "name": "Nicky",
    "platform": "tiktok",
    "correct": 14,
-   "guesses": 93,
+   "guesses": 94,
    "percent": 15
   },
   {
@@ -100,8 +100,8 @@
    "name": "Diego Gonzalez",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 20,
-   "percent": 20
+   "guesses": 21,
+   "percent": 19
   },
   {
    "name": "JimiSleevz",
@@ -149,8 +149,8 @@
    "name": "chadhamden665",
    "platform": "tiktok",
    "correct": 2,
-   "guesses": 8,
-   "percent": 25
+   "guesses": 9,
+   "percent": 22
   },
   {
    "name": "Dozer1972",
@@ -303,8 +303,8 @@
    "name": "Jim87",
    "platform": "tiktok",
    "correct": 1,
-   "guesses": 8,
-   "percent": 12
+   "guesses": 9,
+   "percent": 11
   },
   {
    "name": "Chris Oliver782",
@@ -552,10 +552,10 @@
    "percent": 0
   },
   {
-   "name": "kevinknipple",
+   "name": "Kevin",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 2,
+   "guesses": 3,
    "percent": 0
   },
   {
