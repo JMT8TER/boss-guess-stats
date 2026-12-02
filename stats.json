@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-01T19:37:35-05:00",
+ "updated": "2026-12-01T19:50:07-05:00",
  "total_correct": 157,
- "total_guesses": 1163,
+ "total_guesses": 1166,
  "percent": 13,
  "player_count": 103,
  "players": [
@@ -16,7 +16,7 @@
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 16,
-   "guesses": 136,
+   "guesses": 137,
    "percent": 12
   },
   {
@@ -156,8 +156,8 @@
    "name": "chadhamden665",
    "platform": "tiktok",
    "correct": 2,
-   "guesses": 10,
-   "percent": 20
+   "guesses": 11,
+   "percent": 18
   },
   {
    "name": "Dozer1972",
@@ -310,7 +310,7 @@
    "name": "Chris Oliver782",
    "platform": "tiktok",
    "correct": 1,
-   "guesses": 12,
+   "guesses": 13,
    "percent": 8
   },
   {
