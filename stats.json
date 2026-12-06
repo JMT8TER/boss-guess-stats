@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-06T10:43:41-05:00",
+ "updated": "2026-12-06T11:18:35-05:00",
  "total_correct": 158,
- "total_guesses": 1170,
- "percent": 14,
+ "total_guesses": 1175,
+ "percent": 13,
  "player_count": 103,
  "players": [
   {
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 17,
-   "guesses": 138,
+   "guesses": 139,
    "percent": 12
   },
   {
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 16,
-   "guesses": 125,
+   "guesses": 126,
    "percent": 13
   },
   {
@@ -51,7 +51,7 @@
    "name": "charlesgrates",
    "platform": "tiktok",
    "correct": 6,
-   "guesses": 40,
+   "guesses": 41,
    "percent": 15
   },
   {
@@ -83,18 +83,18 @@
    "percent": 25
   },
   {
-   "name": "cosmotwix",
+   "name": "ryuk0291",
    "platform": "tiktok",
    "correct": 4,
    "guesses": 19,
    "percent": 21
   },
   {
-   "name": "ryuk0291",
+   "name": "cosmotwix",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 19,
-   "percent": 21
+   "guesses": 20,
+   "percent": 20
   },
   {
    "name": "Diego Gonzalez",
@@ -160,18 +160,18 @@
    "percent": 18
   },
   {
-   "name": "chadhamden665",
+   "name": "shawnjones4153",
    "platform": "tiktok",
    "correct": 2,
    "guesses": 12,
    "percent": 17
   },
   {
-   "name": "shawnjones4153",
+   "name": "chadhamden665",
    "platform": "tiktok",
    "correct": 2,
-   "guesses": 12,
-   "percent": 17
+   "guesses": 13,
+   "percent": 15
   },
   {
    "name": "yeeters4life",
