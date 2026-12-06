@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T11:56:07-05:00",
+ "updated": "2026-12-06T12:08:57-05:00",
  "total_correct": 158,
- "total_guesses": 1189,
+ "total_guesses": 1193,
  "percent": 13,
  "player_count": 103,
  "players": [
@@ -9,7 +9,7 @@
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 17,
-   "guesses": 142,
+   "guesses": 143,
    "percent": 12
   },
   {
@@ -23,14 +23,14 @@
    "name": "Nicky",
    "platform": "tiktok",
    "correct": 14,
-   "guesses": 101,
+   "guesses": 102,
    "percent": 14
   },
   {
    "name": "Hutch \ud83c\uddfa\ud83c\uddf8 \ufe3b\u30c7\u2550\u4e00",
    "platform": "tiktok",
    "correct": 8,
-   "guesses": 40,
+   "guesses": 41,
    "percent": 20
   },
   {
@@ -44,8 +44,8 @@
    "name": "austinsquatch",
    "platform": "twitch",
    "correct": 7,
-   "guesses": 51,
-   "percent": 14
+   "guesses": 52,
+   "percent": 13
   },
   {
    "name": "Mark castillo",
