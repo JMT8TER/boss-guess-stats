@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T11:18:35-05:00",
+ "updated": "2026-12-06T11:36:18-05:00",
  "total_correct": 158,
- "total_guesses": 1175,
+ "total_guesses": 1181,
  "percent": 13,
  "player_count": 103,
  "players": [
@@ -9,21 +9,21 @@
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 17,
-   "guesses": 139,
+   "guesses": 140,
    "percent": 12
   },
   {
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 16,
-   "guesses": 126,
+   "guesses": 127,
    "percent": 13
   },
   {
    "name": "Nicky",
    "platform": "tiktok",
    "correct": 14,
-   "guesses": 98,
+   "guesses": 99,
    "percent": 14
   },
   {
@@ -48,18 +48,18 @@
    "percent": 14
   },
   {
-   "name": "charlesgrates",
+   "name": "Mark castillo",
    "platform": "tiktok",
    "correct": 6,
    "guesses": 41,
    "percent": 15
   },
   {
-   "name": "Mark castillo",
+   "name": "charlesgrates",
    "platform": "tiktok",
    "correct": 6,
-   "guesses": 41,
-   "percent": 15
+   "guesses": 42,
+   "percent": 14
   },
   {
    "name": "belkins90",
@@ -93,8 +93,8 @@
    "name": "cosmotwix",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 20,
-   "percent": 20
+   "guesses": 21,
+   "percent": 19
   },
   {
    "name": "Diego Gonzalez",
@@ -107,8 +107,8 @@
    "name": "JimiSleevz",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 29,
-   "percent": 14
+   "guesses": 30,
+   "percent": 13
   },
   {
    "name": "stormshadow\ud83d\udc3b\u200d\u2744\ufe0f\ud83d\udc51",
