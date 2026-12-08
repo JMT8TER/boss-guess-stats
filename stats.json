@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-08T17:56:32-05:00",
+ "updated": "2026-12-08T18:17:06-05:00",
  "total_correct": 160,
- "total_guesses": 1227,
+ "total_guesses": 1236,
  "percent": 13,
- "player_count": 103,
+ "player_count": 104,
  "players": [
   {
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 17,
-   "guesses": 149,
+   "guesses": 150,
    "percent": 11
   },
   {
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 16,
-   "guesses": 134,
+   "guesses": 135,
    "percent": 12
   },
   {
@@ -30,8 +30,8 @@
    "name": "Hutch \ud83c\uddfa\ud83c\uddf8 \ufe3b\u30c7\u2550\u4e00",
    "platform": "tiktok",
    "correct": 8,
-   "guesses": 41,
-   "percent": 20
+   "guesses": 42,
+   "percent": 19
   },
   {
    "name": "xBourbonMeUpx",
@@ -58,7 +58,7 @@
    "name": "charlesgrates",
    "platform": "tiktok",
    "correct": 6,
-   "guesses": 49,
+   "guesses": 50,
    "percent": 12
   },
   {
@@ -114,7 +114,7 @@
    "name": "stormshadow\ud83d\udc3b\u200d\u2744\ufe0f\ud83d\udc51",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 32,
+   "guesses": 33,
    "percent": 12
   },
   {
@@ -177,7 +177,7 @@
    "name": "yeeters4life",
    "platform": "tiktok",
    "correct": 2,
-   "guesses": 20,
+   "guesses": 21,
    "percent": 10
   },
   {
@@ -279,18 +279,18 @@
    "percent": 14
   },
   {
-   "name": "charlesbutts717",
+   "name": "rickybilby",
    "platform": "tiktok",
    "correct": 1,
    "guesses": 7,
    "percent": 14
   },
   {
-   "name": "rickybilby",
+   "name": "charlesbutts717",
    "platform": "tiktok",
    "correct": 1,
-   "guesses": 7,
-   "percent": 14
+   "guesses": 8,
+   "percent": 12
   },
   {
    "name": "Andie J 88",
@@ -310,7 +310,7 @@
    "name": "Chris Oliver782",
    "platform": "tiktok",
    "correct": 1,
-   "guesses": 14,
+   "guesses": 15,
    "percent": 7
   },
   {
@@ -707,6 +707,13 @@
   },
   {
    "name": "stephanielancaster90",
+   "platform": "tiktok",
+   "correct": 0,
+   "guesses": 1,
+   "percent": 0
+  },
+  {
+   "name": "TheLegendOfJosh",
    "platform": "tiktok",
    "correct": 0,
    "guesses": 1,
