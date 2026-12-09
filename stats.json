@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T18:54:49-05:00",
+ "updated": "2026-12-08T19:02:03-05:00",
  "total_correct": 160,
- "total_guesses": 1254,
+ "total_guesses": 1256,
  "percent": 13,
  "player_count": 105,
  "players": [
@@ -9,7 +9,7 @@
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 17,
-   "guesses": 153,
+   "guesses": 154,
    "percent": 11
   },
   {
@@ -114,7 +114,7 @@
    "name": "stormshadow\ud83d\udc3b\u200d\u2744\ufe0f\ud83d\udc51",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 36,
+   "guesses": 37,
    "percent": 11
   },
   {
