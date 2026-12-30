@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-30T15:04:28-05:00",
- "total_correct": 167,
- "total_guesses": 1283,
+ "updated": "2026-12-30T15:09:43-05:00",
+ "total_correct": 168,
+ "total_guesses": 1287,
  "percent": 13,
- "player_count": 106,
+ "player_count": 107,
  "players": [
   {
    "name": "JMJ",
    "platform": "tiktok",
-   "correct": 21,
-   "guesses": 165,
+   "correct": 22,
+   "guesses": 166,
    "percent": 13
   },
   {
@@ -135,8 +135,8 @@
    "name": "MeAndMine",
    "platform": "tiktok",
    "correct": 3,
-   "guesses": 23,
-   "percent": 13
+   "guesses": 24,
+   "percent": 12
   },
   {
    "name": "Josh Beasley",
@@ -265,13 +265,6 @@
    "percent": 17
   },
   {
-   "name": "TC_MI_UP",
-   "platform": "tiktok",
-   "correct": 1,
-   "guesses": 6,
-   "percent": 17
-  },
-  {
    "name": "Cautiously_Optimistic09",
    "platform": "tiktok",
    "correct": 1,
@@ -280,6 +273,13 @@
   },
   {
    "name": "rickybilby",
+   "platform": "tiktok",
+   "correct": 1,
+   "guesses": 7,
+   "percent": 14
+  },
+  {
+   "name": "TC_MI_UP",
    "platform": "tiktok",
    "correct": 1,
    "guesses": 7,
@@ -574,6 +574,13 @@
   },
   {
    "name": "lena_countrygirl",
+   "platform": "tiktok",
+   "correct": 0,
+   "guesses": 1,
+   "percent": 0
+  },
+  {
+   "name": "LimpBagel",
    "platform": "tiktok",
    "correct": 0,
    "guesses": 1,
