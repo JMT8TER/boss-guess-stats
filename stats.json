@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T14:56:18-05:00",
+ "updated": "2026-12-30T15:04:28-05:00",
  "total_correct": 167,
- "total_guesses": 1280,
+ "total_guesses": 1283,
  "percent": 13,
  "player_count": 106,
  "players": [
@@ -9,15 +9,15 @@
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 21,
-   "guesses": 164,
+   "guesses": 165,
    "percent": 13
   },
   {
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 18,
-   "guesses": 143,
-   "percent": 13
+   "guesses": 144,
+   "percent": 12
   },
   {
    "name": "Nicky",
@@ -135,8 +135,8 @@
    "name": "MeAndMine",
    "platform": "tiktok",
    "correct": 3,
-   "guesses": 22,
-   "percent": 14
+   "guesses": 23,
+   "percent": 13
   },
   {
    "name": "Josh Beasley",
