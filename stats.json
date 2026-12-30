@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-30T14:06:43-05:00",
- "total_correct": 164,
- "total_guesses": 1275,
+ "updated": "2026-12-30T14:45:23-05:00",
+ "total_correct": 166,
+ "total_guesses": 1278,
  "percent": 13,
  "player_count": 106,
  "players": [
   {
    "name": "JMJ",
    "platform": "tiktok",
-   "correct": 19,
-   "guesses": 162,
+   "correct": 20,
+   "guesses": 163,
    "percent": 12
   },
   {
    "name": "shedmanstu",
    "platform": "tiktok",
-   "correct": 17,
-   "guesses": 142,
-   "percent": 12
+   "correct": 18,
+   "guesses": 143,
+   "percent": 13
   },
   {
    "name": "Nicky",
@@ -107,8 +107,8 @@
    "name": "cosmotwix",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 25,
-   "percent": 16
+   "guesses": 26,
+   "percent": 15
   },
   {
    "name": "JimiSleevz",
