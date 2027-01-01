@@ -1,22 +1,22 @@
 {
- "updated": "2027-01-01T18:15:45-05:00",
- "total_correct": 172,
- "total_guesses": 1319,
+ "updated": "2027-01-01T18:29:01-05:00",
+ "total_correct": 173,
+ "total_guesses": 1330,
  "percent": 13,
  "player_count": 109,
  "players": [
   {
    "name": "JMJ",
    "platform": "tiktok",
-   "correct": 22,
-   "guesses": 170,
+   "correct": 23,
+   "guesses": 171,
    "percent": 13
   },
   {
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 19,
-   "guesses": 147,
+   "guesses": 148,
    "percent": 13
   },
   {
@@ -30,8 +30,8 @@
    "name": "Hutch",
    "platform": "tiktok",
    "correct": 8,
-   "guesses": 45,
-   "percent": 18
+   "guesses": 46,
+   "percent": 17
   },
   {
    "name": "xBourbonMeUpx",
@@ -51,14 +51,14 @@
    "name": "Mark castillo",
    "platform": "tiktok",
    "correct": 6,
-   "guesses": 42,
+   "guesses": 43,
    "percent": 14
   },
   {
    "name": "charlesgrates",
    "platform": "tiktok",
    "correct": 6,
-   "guesses": 55,
+   "guesses": 56,
    "percent": 11
   },
   {
@@ -114,14 +114,14 @@
    "name": "JimiSleevz",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 33,
+   "guesses": 34,
    "percent": 12
   },
   {
    "name": "alucard420",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 37,
+   "guesses": 38,
    "percent": 11
   },
   {
@@ -139,17 +139,17 @@
    "percent": 25
   },
   {
-   "name": "yeeters4life",
-   "platform": "tiktok",
-   "correct": 3,
-   "guesses": 23,
-   "percent": 13
-  },
-  {
    "name": "MeAndMine",
    "platform": "tiktok",
    "correct": 3,
    "guesses": 26,
+   "percent": 12
+  },
+  {
+   "name": "yeeters4life",
+   "platform": "tiktok",
+   "correct": 3,
+   "guesses": 24,
    "percent": 12
   },
   {
@@ -597,7 +597,7 @@
    "name": "Lord Tyrus",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 2,
+   "guesses": 3,
    "percent": 0
   },
   {
@@ -625,7 +625,7 @@
    "name": "mario",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 5,
+   "guesses": 6,
    "percent": 0
   },
   {
@@ -751,7 +751,7 @@
    "name": "TheLegendOfJosh",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 1,
+   "guesses": 2,
    "percent": 0
   },
   {
