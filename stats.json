@@ -1,23 +1,23 @@
 {
- "updated": "2027-01-01T18:06:10-05:00",
- "total_correct": 170,
- "total_guesses": 1313,
+ "updated": "2027-01-01T18:15:45-05:00",
+ "total_correct": 172,
+ "total_guesses": 1319,
  "percent": 13,
- "player_count": 108,
+ "player_count": 109,
  "players": [
   {
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 22,
-   "guesses": 169,
+   "guesses": 170,
    "percent": 13
   },
   {
    "name": "shedmanstu",
    "platform": "tiktok",
-   "correct": 18,
-   "guesses": 146,
-   "percent": 12
+   "correct": 19,
+   "guesses": 147,
+   "percent": 13
   },
   {
    "name": "Nicky",
@@ -30,7 +30,7 @@
    "name": "Hutch",
    "platform": "tiktok",
    "correct": 8,
-   "guesses": 44,
+   "guesses": 45,
    "percent": 18
   },
   {
@@ -118,6 +118,13 @@
    "percent": 12
   },
   {
+   "name": "alucard420",
+   "platform": "tiktok",
+   "correct": 4,
+   "guesses": 37,
+   "percent": 11
+  },
+  {
    "name": "stormshadow\ud83d\udc3b\u200d\u2744\ufe0f\ud83d\udc51",
    "platform": "tiktok",
    "correct": 4,
@@ -151,13 +158,6 @@
    "correct": 3,
    "guesses": 27,
    "percent": 11
-  },
-  {
-   "name": "Locutus420",
-   "platform": "tiktok",
-   "correct": 3,
-   "guesses": 36,
-   "percent": 8
   },
   {
    "name": "Mike Haggitt",
@@ -555,7 +555,7 @@
    "name": "Jill Kaasteen",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 2,
+   "guesses": 3,
    "percent": 0
   },
   {
@@ -686,6 +686,13 @@
   },
   {
    "name": "rob_dalawang_ulo",
+   "platform": "tiktok",
+   "correct": 0,
+   "guesses": 1,
+   "percent": 0
+  },
+  {
+   "name": "Rod",
    "platform": "tiktok",
    "correct": 0,
    "guesses": 1,
