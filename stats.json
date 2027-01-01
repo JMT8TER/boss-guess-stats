@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T18:29:01-05:00",
+ "updated": "2027-01-01T18:39:13-05:00",
  "total_correct": 173,
- "total_guesses": 1330,
+ "total_guesses": 1341,
  "percent": 13,
  "player_count": 109,
  "players": [
@@ -9,14 +9,14 @@
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 23,
-   "guesses": 171,
+   "guesses": 172,
    "percent": 13
   },
   {
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 19,
-   "guesses": 148,
+   "guesses": 149,
    "percent": 13
   },
   {
@@ -30,7 +30,7 @@
    "name": "Hutch",
    "platform": "tiktok",
    "correct": 8,
-   "guesses": 46,
+   "guesses": 47,
    "percent": 17
   },
   {
@@ -51,14 +51,14 @@
    "name": "Mark castillo",
    "platform": "tiktok",
    "correct": 6,
-   "guesses": 43,
+   "guesses": 44,
    "percent": 14
   },
   {
    "name": "charlesgrates",
    "platform": "tiktok",
    "correct": 6,
-   "guesses": 56,
+   "guesses": 57,
    "percent": 11
   },
   {
@@ -114,14 +114,7 @@
    "name": "JimiSleevz",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 34,
-   "percent": 12
-  },
-  {
-   "name": "alucard420",
-   "platform": "tiktok",
-   "correct": 4,
-   "guesses": 38,
+   "guesses": 35,
    "percent": 11
   },
   {
@@ -130,6 +123,13 @@
    "correct": 4,
    "guesses": 37,
    "percent": 11
+  },
+  {
+   "name": "alucard420",
+   "platform": "tiktok",
+   "correct": 4,
+   "guesses": 39,
+   "percent": 10
   },
   {
    "name": "9LivesGam1ng",
@@ -149,7 +149,7 @@
    "name": "yeeters4life",
    "platform": "tiktok",
    "correct": 3,
-   "guesses": 24,
+   "guesses": 25,
    "percent": 12
   },
   {
@@ -555,7 +555,7 @@
    "name": "Jill Kaasteen",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 3,
+   "guesses": 4,
    "percent": 0
   },
   {
@@ -625,7 +625,7 @@
    "name": "mario",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 6,
+   "guesses": 7,
    "percent": 0
   },
   {
@@ -751,7 +751,7 @@
    "name": "TheLegendOfJosh",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 2,
+   "guesses": 3,
    "percent": 0
   },
   {
