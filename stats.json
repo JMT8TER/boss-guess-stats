@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T17:42:20-05:00",
+ "updated": "2027-01-01T18:06:10-05:00",
  "total_correct": 170,
- "total_guesses": 1303,
+ "total_guesses": 1313,
  "percent": 13,
  "player_count": 108,
  "players": [
@@ -9,14 +9,14 @@
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 22,
-   "guesses": 168,
+   "guesses": 169,
    "percent": 13
   },
   {
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 18,
-   "guesses": 145,
+   "guesses": 146,
    "percent": 12
   },
   {
@@ -30,8 +30,8 @@
    "name": "Hutch",
    "platform": "tiktok",
    "correct": 8,
-   "guesses": 43,
-   "percent": 19
+   "guesses": 44,
+   "percent": 18
   },
   {
    "name": "xBourbonMeUpx",
@@ -58,7 +58,7 @@
    "name": "charlesgrates",
    "platform": "tiktok",
    "correct": 6,
-   "guesses": 54,
+   "guesses": 55,
    "percent": 11
   },
   {
@@ -107,14 +107,14 @@
    "name": "cosmotwix",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 28,
+   "guesses": 29,
    "percent": 14
   },
   {
    "name": "JimiSleevz",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 32,
+   "guesses": 33,
    "percent": 12
   },
   {
@@ -135,8 +135,8 @@
    "name": "yeeters4life",
    "platform": "tiktok",
    "correct": 3,
-   "guesses": 22,
-   "percent": 14
+   "guesses": 23,
+   "percent": 13
   },
   {
    "name": "MeAndMine",
@@ -555,7 +555,7 @@
    "name": "Jill Kaasteen",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 1,
+   "guesses": 2,
    "percent": 0
   },
   {
@@ -597,7 +597,7 @@
    "name": "Lord Tyrus",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 1,
+   "guesses": 2,
    "percent": 0
   },
   {
@@ -625,7 +625,7 @@
    "name": "mario",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 4,
+   "guesses": 5,
    "percent": 0
   },
   {
