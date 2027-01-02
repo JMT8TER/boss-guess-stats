@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T18:56:45-05:00",
- "total_correct": 173,
- "total_guesses": 1357,
+ "updated": "2027-01-01T19:07:33-05:00",
+ "total_correct": 174,
+ "total_guesses": 1367,
  "percent": 13,
  "player_count": 109,
  "players": [
@@ -9,15 +9,15 @@
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 23,
-   "guesses": 174,
+   "guesses": 175,
    "percent": 13
   },
   {
    "name": "shedmanstu",
    "platform": "tiktok",
    "correct": 19,
-   "guesses": 151,
-   "percent": 13
+   "guesses": 152,
+   "percent": 12
   },
   {
    "name": "Nicky",
@@ -30,7 +30,7 @@
    "name": "Hutch",
    "platform": "tiktok",
    "correct": 8,
-   "guesses": 49,
+   "guesses": 50,
    "percent": 16
   },
   {
@@ -58,7 +58,7 @@
    "name": "charlesgrates",
    "platform": "tiktok",
    "correct": 6,
-   "guesses": 58,
+   "guesses": 59,
    "percent": 10
   },
   {
@@ -104,11 +104,18 @@
    "percent": 17
   },
   {
+   "name": "yeeters4life",
+   "platform": "tiktok",
+   "correct": 4,
+   "guesses": 28,
+   "percent": 14
+  },
+  {
    "name": "cosmotwix",
    "platform": "tiktok",
    "correct": 4,
-   "guesses": 29,
-   "percent": 14
+   "guesses": 30,
+   "percent": 13
   },
   {
    "name": "JimiSleevz",
@@ -147,13 +154,6 @@
   },
   {
    "name": "Josh Beasley",
-   "platform": "tiktok",
-   "correct": 3,
-   "guesses": 27,
-   "percent": 11
-  },
-  {
-   "name": "yeeters4life",
    "platform": "tiktok",
    "correct": 3,
    "guesses": 27,
@@ -443,7 +443,7 @@
    "name": "Dirtyferg",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 8,
+   "guesses": 9,
    "percent": 0
   },
   {
@@ -555,7 +555,7 @@
    "name": "Jill Kaasteen",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 5,
+   "guesses": 6,
    "percent": 0
   },
   {
@@ -625,7 +625,7 @@
    "name": "mario",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 9,
+   "guesses": 10,
    "percent": 0
   },
   {
@@ -751,7 +751,7 @@
    "name": "TheLegendOfJosh",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 5,
+   "guesses": 6,
    "percent": 0
   },
   {
