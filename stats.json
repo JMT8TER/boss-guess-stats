@@ -1,23 +1,23 @@
 {
- "updated": "2027-01-01T19:23:52-05:00",
- "total_correct": 176,
- "total_guesses": 1383,
+ "updated": "2027-01-01T19:25:58-05:00",
+ "total_correct": 179,
+ "total_guesses": 1390,
  "percent": 13,
- "player_count": 109,
+ "player_count": 110,
  "players": [
   {
    "name": "JMJ",
    "platform": "tiktok",
    "correct": 24,
-   "guesses": 177,
-   "percent": 14
+   "guesses": 178,
+   "percent": 13
   },
   {
    "name": "shedmanstu",
    "platform": "tiktok",
-   "correct": 19,
-   "guesses": 154,
-   "percent": 12
+   "correct": 20,
+   "guesses": 155,
+   "percent": 13
   },
   {
    "name": "Nicky",
@@ -30,8 +30,8 @@
    "name": "Hutch",
    "platform": "tiktok",
    "correct": 8,
-   "guesses": 51,
-   "percent": 16
+   "guesses": 52,
+   "percent": 15
   },
   {
    "name": "xBourbonMeUpx",
@@ -76,6 +76,13 @@
    "percent": 20
   },
   {
+   "name": "yeeters4life",
+   "platform": "tiktok",
+   "correct": 5,
+   "guesses": 31,
+   "percent": 16
+  },
+  {
    "name": "StephiezCreations",
    "platform": "tiktok",
    "correct": 4,
@@ -108,13 +115,6 @@
    "platform": "tiktok",
    "correct": 4,
    "guesses": 31,
-   "percent": 13
-  },
-  {
-   "name": "yeeters4life",
-   "platform": "tiktok",
-   "correct": 4,
-   "guesses": 30,
    "percent": 13
   },
   {
@@ -186,6 +186,13 @@
    "correct": 2,
    "guesses": 27,
    "percent": 7
+  },
+  {
+   "name": "Badlyshavedape",
+   "platform": "tiktok",
+   "correct": 1,
+   "guesses": 1,
+   "percent": 100
   },
   {
    "name": "camsikes",
@@ -317,7 +324,7 @@
    "name": "mario",
    "platform": "tiktok",
    "correct": 1,
-   "guesses": 12,
+   "guesses": 13,
    "percent": 8
   },
   {
@@ -562,7 +569,7 @@
    "name": "Jill Kaasteen",
    "platform": "tiktok",
    "correct": 0,
-   "guesses": 8,
+   "guesses": 9,
    "percent": 0
   },
   {
